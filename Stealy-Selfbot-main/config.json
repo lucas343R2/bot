@@ -1,0 +1,13 @@
+{
+    "token": "95ba880294918b676320757f4a8b51f86c70023e7be4f0217a3669758dbfb3451990ff07b3dee7e297aa877f3212d04b854a8132f6dbaa16a55803e8b0fd461ad308e513d817b5d2a4023317b9eb8926",
+    "guild_id": "1414256288719962196",
+    "log_channel": "1414260759474475108",
+    "staff_role": "ROLE_ID",
+    "whitelist_role": "ROLE_ID",
+    "owners": [
+        "1382371675655503993"
+    ],
+    "users": [
+        "b3351362a671f95a9bbcb29b5ea81798e7211c4ac92a38748f36c98c323f54ea51f0ffec3e068e7bd19c1cbf48d05303ee219dfab9058cb1c1e7132fdbde94f60e2a781aa9c75d93799f061642ccae16"
+    ]
+}

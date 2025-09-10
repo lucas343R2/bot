@@ -1,0 +1,162 @@
+{
+    "new_users": true,
+    "enable": true,
+    "prefix": "+",
+    "language": "fr",
+    "status": "idle",
+    "device": "desktop",
+    "twitch": "https://twitch.tv/002-sans",
+    "set_afk": false,
+    "description": null,
+    "nitro_sniper": false,
+    "log_color": "#FFFFFF",
+    "auto_templates": false,
+    "auto_mute_guilds": true,
+    "reminder": [],
+    "nolock_dm": [],
+    "auto_react": [],
+    "noleave_guilds": [],
+    "noleave_groups": [],
+    "payment": {
+        "paypal": null,
+        "ltc": null
+    },
+    "clan": {
+        "multi": false,
+        "guilds": []
+    },
+    "stats": {
+        "sniped": 0,
+        "messages_deleted": 0,
+        "messages_created": 90
+    },
+    "anti_group": {
+        "status": false,
+        "message": null,
+        "silent": false,
+        "no_leave": [],
+        "whitelist": [],
+        "no_add": []
+    },
+    "voice": {
+        "connect": true,
+        "channelId": null,
+        "mute": true,
+        "deaf": true,
+        "video": true,
+        "stream": true,
+        "antijoin": [],
+        "whitelist": []
+    },
+    "logger": {
+        "guilds": {
+            "enable": true,
+            "url": "https://discord.com/api/v9/webhooks/1414275997808988280/37AV78iEfrr68IGQLNwVZdwd9CBF4eyiEgHnlzDoedh6-vHp-rqbJkWP3_qjWUERElDE"
+        },
+        "profiles": {
+            "enable": true,
+            "url": "https://discord.com/api/v9/webhooks/1414276021712191609/_0bTQRVCJ6AaR40Ilsh5b4pBJ1Fwu6r2UTC8tOcSe4dMiSu0kUEdHMx0mEHwP-6egIMS"
+        },
+        "lock_url": {
+            "enable": true,
+            "url": "https://discord.com/api/v9/webhooks/1414276025080348784/2hnGhFsUfdC_HCWVrji5EVOVrYcelJjBKRQgzo6oMr2GPKIs8fm3zawo5eke7ue6NsOZ"
+        },
+        "templates": {
+            "enable": true,
+            "url": "https://discord.com/api/v9/webhooks/1414276003697655828/SwyoQy_G7pZeSdZ4DxrUZXQzw-Q_DnOJMaGij5lU1jHYtpJfh7m57n6E9ZkUqnEjHgtH"
+        },
+        "snipe_url": {
+            "enable": true,
+            "url": "https://discord.com/api/v9/webhooks/1414276028154773544/wzb5mxg0nG6-YMWmO9uMTN8MJZIZBrDJ8d3-MILgDlqxdtDGtaw37wD9nFsowdD_Ugcf"
+        },
+        "anti_group": {
+            "enable": true,
+            "url": "https://discord.com/api/v9/webhooks/1414276000438550718/duU9DaHqYFi-3tfHONavc0X0C3dNawu_Il0TYwd615WlgbqDujjnzmOLVxcQ8wAzjQ2t"
+        },
+        "ghostpings": {
+            "enable": true,
+            "url": "https://discord.com/api/v9/webhooks/1414276007287848960/fHADh0eWNVacqev0LJ0_8WCgNQovj1e0vdTs-nUKBcUVd5eQ-vlQIl1-iRjHVap4bUG1"
+        },
+        "nitro_sniper": {
+            "enable": true,
+            "url": "https://discord.com/api/v9/webhooks/1414276017089941574/bxLZEi-vuIU8sLXc54jcKw7Wb6ijV6kmO_3sWF3fmjZf0EfteGjhMwAHmS7IEJbMO2oz"
+        },
+        "message_delete": {
+            "enable": true,
+            "url": "https://discord.com/api/v9/webhooks/1414276011251470467/96KwNg5cyCoHu_KhePfJjx_89AO0RmqiwGrsKqXx2bBOlftSuZPt4zFlPV-eps4-mW5Q"
+        },
+        "message_update": {
+            "enable": true,
+            "url": "https://discord.com/api/v9/webhooks/1414276014288273458/BNJTC-VlBgbodZsmkfVw-22KY2yHaVfFZoz3OvJTiyH8qjh5r8LB71-iIOtQm6HE9uhQ"
+        }
+    },
+    "snipe_url": [],
+    "lock_url": [],
+    "blacklist": [],
+    "rpc": {
+        "status": true,
+        "name": "⚡",
+        "type": 5,
+        "details": "Stealy",
+        "platform": "desktop",
+        "application_id": "1339555215782707282",
+        "assets": {
+            "large_image": "mp:external/77_4czkhFeGsUq1JY0nnFNtuZO5CH6qfPaKHpb0sYhY/https/i.imgur.com/0LxRndR.png?width=473&height=473"
+        },
+        "buttons": [
+            "⚡・Stealy"
+        ],
+        "metadata": {
+            "button_urls": [
+                "https://discord.gg/F7S9CwSK7p"
+            ]
+        }
+    },
+    "spotify": {
+        "status": false,
+        "name": "Spotify",
+        "type": 2,
+        "flags": 48,
+        "party": {
+            "id": "spotify:ID"
+        },
+        "sync_id": "1J03Vp93ybKIxfzYI4YJtL",
+        "metadata": {
+            "context_uri": null,
+            "artist_ids": [],
+            "album_id": "2M2Ae2SvZe3fmzUtlVOV5Z"
+        },
+        "assets": {
+            "large_image": "mp:external/77_4czkhFeGsUq1JY0nnFNtuZO5CH6qfPaKHpb0sYhY/https/i.imgur.com/0LxRndR.png?width=473&height=473"
+        },
+        "secrets": {
+            "join": "44d736dd2cac2417dd86bb0a26c1f11dd8b12754",
+            "spectate": "a099af4e7afcd0264b302f052ad658f7f725e742",
+            "match": "473638f97aa6997bbc40221cb0c0bb70fd3e25fd"
+        }
+    },
+    "setgame": {
+        "status": false,
+        "name": "ㅤ",
+        "platform": "ps5",
+        "type": 0
+    },
+    "custom": {
+        "status": true,
+        "state": "/stealy",
+        "details": "recommend",
+        "emoji": null
+    },
+    "multi": {
+        "status": true,
+        "interval": 15,
+        "type": [],
+        "presence": [],
+        "rpc": []
+    },
+    "multispoof": {
+        "status": false,
+        "devices": []
+    },
+    "messages_deleted": 10
+}
